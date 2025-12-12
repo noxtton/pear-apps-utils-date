@@ -1,6 +1,6 @@
 {
   "name": "pear-apps-utils-date",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "utility for formating and sorting dates",
   "main": "index.js",
   "license": "Apache-2.0",
